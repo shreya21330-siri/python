@@ -28,4 +28,4 @@
 # now we want 5 so 4 +1 is  5 so 4 and 1 is 1 and other is 0
 
 
-n=101
+
