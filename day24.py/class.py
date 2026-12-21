@@ -43,3 +43,4 @@
 #     print("strong number")
 # else:
 #     print("not strong number")
+
